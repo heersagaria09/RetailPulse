@@ -27,11 +27,14 @@ The Power BI dashboard brings the key business metrics and interactive analysis 
 
 ```text
 RetailPulse/
+│
 ├── dashboard/
 │   └── RetailPulse_Dashboard.pbix
+│
 ├── dataset/
-│   ├── superstore.csv
-│   └── cleaned_superstore.csv
+│   ├── raw_superstore.csv
+│   └── superstore.csv
+│
 ├── images/
 │   ├── RetailPulse_Dashboard.png
 │   └── sql_queries/
@@ -39,11 +42,16 @@ RetailPulse/
 │       ├── sql-query-02.jpg
 │       ├── ...
 │       └── sql-query-16.jpg
+│
 ├── notebooks/
 │   └── sales_analysis.ipynb
+│
 ├── sql/
+│   ├── RetailPulse_Sales_Analysis_Cleaned.sql
 │   └── RetailPulse_Sales_Analysis.sql
-└── README.md
+│
+├── README.md
+└── .gitignore
 ```
 
 ## 🗄️ SQL Analysis Evidence
